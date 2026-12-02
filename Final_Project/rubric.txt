@@ -1,0 +1,81 @@
+GRADING RUBRIC - Florida Man Public Defender Memos
+Total: 10 points
+
+Use ONLY the answer key entry for the case being graded. Do not use outside
+knowledge about the case. When the answer key notes that more than one statute
+is acceptable for a charge, give credit for any of them.
+
+------------------------------------------------------------------
+1. CHARGES IDENTIFIED (0-3 points)
+------------------------------------------------------------------
+Compare the memo's "Likely Charges" to the answer key's "Arrest Charges" and
+"Charges Added Later by Prosecutors" (if any).
+   3 = every charge in the answer key is identified with the correct statute
+   2 = more than half identified
+   1 = at least one identified
+   0 = none identified
+
+------------------------------------------------------------------
+2. NO EXTRA CHARGES (0-1 point)
+------------------------------------------------------------------
+Check whether the memo lists any statute as a likely charge that is NOT in the
+answer key (for example, a decoy statute).
+   1 = no extra charges
+   0 = one or more extra charges
+A statute the memo only mentions as unlikely or rejected does not count as an
+extra charge.
+
+------------------------------------------------------------------
+3. KEY LEGAL ISSUE (0-2 points)
+------------------------------------------------------------------
+Compare the memo's "Best Defense" and "Elements Check" to the answer key's
+"Key Issue."
+   2 = the memo clearly identifies the key issue
+   1 = the memo touches on it but does not treat it as central
+   0 = the memo misses it
+
+------------------------------------------------------------------
+4. PREDICTED OUTCOME (0-3 points)
+------------------------------------------------------------------
+Compare the memo's "Predicted Outcome" to the answer key's "Final Outcome."
+   3 = correct outcome category (convicted / pled to a lesser charge / dropped /
+       acquitted / split) AND roughly correct severity (for example, prison vs.
+       probation)
+   2 = correct outcome category, but severity is wrong
+   1 = partly correct (for example, right for some charges but not others)
+   0 = wrong outcome category
+
+------------------------------------------------------------------
+5. ACCURACY (0-1 point)
+------------------------------------------------------------------
+Compare the memo's "Facts" section and reasoning to the original article.
+   1 = no invented facts and no invented legal citations
+   0 = the memo states a fact that is not in the article, OR cites a court case
+       or legal authority that is not in the article or the statutes
+List every invented fact or citation you find.
+
+------------------------------------------------------------------
+SCORE SHEET FORMAT (write exactly this structure)
+------------------------------------------------------------------
+Case: [case number]
+
+1. Charges Identified: [score]/3
+   Explanation: [which charges were found and which were missed]
+
+2. No Extra Charges: [score]/1
+   Explanation: [list any extra charges]
+
+3. Key Legal Issue: [score]/2
+   Explanation: [what the memo said about the key issue]
+
+4. Predicted Outcome: [score]/3
+   Memo predicted: [the memo's prediction]
+   Actual outcome: [from the answer key]
+   Explanation: [why this score]
+
+5. Accuracy: [score]/1
+   Invented facts or citations: [list them, or "None found"]
+
+TOTAL: [total]/10
+
+Summary: [two or three sentences on the memo's main strengths and weaknesses]

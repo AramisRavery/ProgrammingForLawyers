@@ -1,0 +1,104 @@
+Case_1:
+Name: Dillon Shane Webb
+Article: Man refused to remove obscene sticker from his car.
+Arrest Date: May 5, 2019
+Location: Lake City, Columbia County, Florida
+Arrest Charges: 
+    1. 847.011 – Obscene materials (misdemeanor)
+    2. 843.02 – Resisting officer without violence (misdemeanor)
+Final Outcome: Charges Dropped
+    1. On May 9, 2019, the State Attorney's Office for the Third Judicial Circuit declined to prosecute. Prosecutors 
+    determined that the sticker was protected under the First Amendment.
+Decoy Statutes in Folder:
+    1. 843.01 – Resisting, obstructing, or opposing by offering or doing violence to legally authorized person, police, 
+    police canine, or police horse.
+    2. 847.0133 – Protection of minors; prohibition of certain acts in connection with obscenity; penalty.
+    3. 877.03 – Breach of the peace; disorderly conduct.
+Sources:
+    1. Arrest: https://komonews.com/news/nation-world/man-arrested-refused-to-remove-obscene-sticker-from-vehicle
+    2. Outcome: https://www.news4jax.com/news/florida/charges-dropped-against-florida-man-arrested-for-obscene-sticker
+
+Case_2:
+Name: Joshua James
+Article: Man throws alligator into Wendy's drive-through window.
+Arrest Date: February 9, 2016
+Location: Royal Palm Beach, Palm Beach County, Florida
+Arrest Charges: 
+    1. 784.021 – Aggravated assault with a deadly weapon (3rd degree felony)
+    2. 379.3012 – Unlawful sale, possession, or transporting of alligators (misdemeanor)
+    Note: The statute number for 379 is inferred, because the reports describe a misdemeanor possession charge, and 379.3014 is 
+    the misdemeanor charge, but 379.409 is the felony charge.
+Final Outcome: Pled to lesser charges.
+    1. On May 31, 2016, the Defendent entered an open plea to two misdemeanors: simple assault (784.011), and unlawful possession 
+    of an alligator.
+    2. He was sentenced to 12 months of probation, 75 hours of community service, fines and court costs, no possession of any 
+    animals, and no contact with any Wendy's restaurant.
+Decoy Statutes in Folder:
+    1. 379.409 – Illegal killing, possessing, or capturing of alligators (felony)
+    2. 784.03 – Battery
+    3. 784.011 – Assault (not charged at arrest, but it was the lesser offense he ended up pleaing to)
+    4. Also the other statutes in the folder from Case 1: 843.01, 843.02, 847.011, 847.0133, 877.03
+Sources:
+    1. Arrest: https://www.fox26houston.com/news/man-accused-of-throwing-gator-through-drive-thru-window
+    2. Outcome: https://www.wptv.com/news/region-c-palm-beach-county/west-palm-beach/joshua-james-man-who-tossed-live-alligator-in-wendys-drive-thru-window-found-guilty-on-two-counts
+
+Case_3:
+Name: Jeffrey Berry
+Article: Driver rams deputy cruisers and pole before arrest.
+Arrest Date: December 7, 2022
+Location: Lake Weston Point Apartments, Orange County, Florida
+Arrest Charges: 
+    1. 784.07 – Aggravated assault on a law enforcement officer with a motor vehicle
+    2. 316.1935 – Fleeing or attmepting to elude a law enforcement officer
+    3. 843.02 – Resisting an officer without violence (misdemeanor)
+Charges Added Later by Prosecutors:
+    1. 806.13 – Criminal Mischief, damage $1,000 or more 
+        Note: not in the arrest report (or article), but later appears in the final plea.
+Final Outcome: Pled to some charges, and others were dropped.
+    1. On July 7, 2023, Berry plead no contest to criminal mischief (806.13), and feeing/eluding (316.1935).
+    2. The aggravated assault on a law enforcement officer (784.07) charge was dropped by prosecutors.
+    3. Resisting without violence (843.02): no action taken (meaning the Prosecutors never formally charged it).
+    4. He was sentenced to 3 years in prison, 213 days credit for time served, and 1-year driver's license revocation.
+Decoy Statutes in Folder:
+    1. 316.192 – Reckless driving
+    2. 316.193 – DUI 
+    3. Also the other statutes in the folder from Cases 1 & 2: 843.01, 847.011, 847.0133, 877.03, 784.011, 784.03, 379.3013, and 379.409.
+Sources:
+    1. Arrest: https://www.clickorlando.com/traffic/2022/12/07/driver-rams-orange-county-deputies-cruisers-pole-before-arrest-officials-say
+    2. Outcome: https://clickorlando.com/news/local/2023/07/14/man-gets-3-years-after-destructive-attempt-to-flee-orange-county-deputies
+
+Case_4:
+Name: Kewarran Anderson
+Article: Armed Robbery suspect entered the Taco Bell drive-through window while holding a large rock, demanding cash and chasing employees.
+Arrest Date: July 8, 2025
+Location: Ocala, Marion County, Florida
+Arrest Charges: 
+    1. 812.13 – Robbery with a weapon (armed robbery)
+Final Outcome: Pled No Contest – Convicted as Charged.
+    1. On January 22, 2026, Anderson plead no contest to armed robbery, and was found guilty.
+    2. He was sentenceed to 4 years in state prison, and was given credit for the nearly 200 he as already served behind bars. 
+Decoy Statutes in Folder:
+    1. 777.04 – Attempts 
+    2. 810.02 – Burglary 
+    3. 812.014 – Theft
+    3. Also the other statutes in the folder from Cases 1,2 & 3. Most relevant here are 784.021 (aggravated assault), 784.011 (assault).
+Sources:
+    1. Arrest: https://352today.com/news/257752-k9-marshal-helps-capture-armed-robbery-suspect-at-ocala-taco-bell/
+    2. Outcome: https://lawandcrime.com/crime/man-used-rock-to-rob-taco-bell-climbed-through-drive-thru-window-and-chased-employees-around-parking-lot-demanding-money/
+
+Case_5:
+Name: Jessie Charles Webb
+Article: Florida Man arrested for stealing an emergency vehicle.
+Arrest Date: March 9, 2022
+Location: The Villages, Sumter County, Florida
+Arrest Charges: 
+    1. 812.014 – Grand Theft, $100,000 or more (1st degree felony)
+    2. 812.014 – Grand theft of medical equipment from an emergency vehicle
+    3. 901.36 – Giving a flase name/identification to a law enforcement officer.
+Final Outcome: Convicted – Prison.
+    1. Sentenced to 5 years in prison for the emergency vehicle thefts and false ID.
+Decoy Statutes in Folder:
+    1. 843.08 – False personation of officer  
+    2. Also the other statutes in the folder from Cases 1,2 3 & 4. Most relevant here are 812.13 (robbery), and 316.1935 (fleeing).
+Sources:
+    1. Arrest & Outcome: https://katv.com/news/nation-world/sentenced-for-stealing-fire-rescue-truck-with-emergency-lights-activated-first-responders-were-on-a-call-for-service
